@@ -64,7 +64,9 @@ function CaseStudies() {
             <ArrowRight className="size-4" />
           </button>
         </div>
-        <LinkArrow className="absolute right-0 justify-self-end text-end">View All</LinkArrow>
+        <div className='absolute right-0'>
+          <LinkArrow>View All</LinkArrow>
+        </div>
       </SectionShell>
     </SectionShell>
   )
